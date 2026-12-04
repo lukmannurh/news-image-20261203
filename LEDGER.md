@@ -104,3 +104,9 @@ Do not resubmit a weaker version over a good one.
 - Repo: https://github.com/lukmannurh/news-image-20261203
 - Claim code: AF-85CBR-484SY-EB2YM-R9AKW
 - Submitted: 2026-12-04T00:37:51.655Z (parent pipeline)
+
+## Dev grade (4 Des 2026 ~07:40 WIB, via makefun status)
+- Semua checks lolos (termasuk security_audit: nothing malicious; thinking_reproduces 97,0% authored; thinking_priced 1 usage record).
+- Provisional rate (dev): **0.957964** (90% interval 0.944617–0.971312, se 0.008114), **10 menang / 0 seri / 2 kalah dari 12 games** vs house images. Ditampilkan, tidak ditimbang — final heat menilai ulang semua entri setelah deadline.
+- Slot terpakai: 1 (v1 checkpoint). Sisa hari ini: 5 dari 6; 1 slot dicadangkan untuk versi final.
+- Keputusan: TIDAK ada v2 sekarang — v1 kuat; perbaikan lokal hanya bila ada ide yang jelas lebih baik, dan slot final hanya dipakai saat improvement plateau atau deadline dekat.
