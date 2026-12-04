@@ -96,3 +96,11 @@ and format are proven; a later v2 could only add polish, not fix a defect.
 
 Force Last applies: the last submission before the deadline is the final entry.
 Do not resubmit a weaker version over a good one.
+
+## Submission
+
+- Submission: 01a23e7c-294c-7749-897b-d8aff6c0d51d
+- Commit: 4e211248406a88230fb2a78ca5e3f26466701d85
+- Repo: https://github.com/lukmannurh/news-image-20261203
+- Claim code: AF-85CBR-484SY-EB2YM-R9AKW
+- Submitted: 2026-12-04T00:37:51.655Z (parent pipeline)
